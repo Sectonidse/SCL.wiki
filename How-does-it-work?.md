@@ -21,4 +21,5 @@ Commander checks if receiver[0] for the actual commands, if it has one then the 
 
 After the command is done, it'll execute the aftermath() def if it's not in the script mode (if SCLipt was drag-n-dropped into SCL).
 
-[NOT FINISHED]
+# And then the aftermath().
+aftermath() is a def that

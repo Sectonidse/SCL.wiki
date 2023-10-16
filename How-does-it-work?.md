@@ -8,8 +8,8 @@ dFileInsides - a str variable, has all the lines of script drag-n-dropped into S
 cmds - a dict variable containing all the help for commander() commands.
 
 # At first, there was a commander().
-Commander is a def that contains all the commands. Here's one of them.
-![image](https://github.com/Sectonidse/SCL/assets/94748461/610d094a-6e07-478f-b166-322d88552de6)
+Commander is a def that contains all the commands. Here's one of them. 
+![image](https://github.com/Sectonidse/SCL/assets/94748461/610d094a-6e07-478f-b166-322d88552de6) 
 Yes, i know that i could have used match case, but it was too late for me to learn about it (I'll reconstruct the code later).
 
 ***

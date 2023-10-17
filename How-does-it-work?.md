@@ -17,13 +17,17 @@ Yes, i know that i could have used match case, but it was too late for me to lea
 
 ***
 
-Commander checks if receiver[0] for the actual commands, if it has one then the command is executed, else it'll print "This command does not exist."
+Commander checks if `receiver[0]` for the actual commands, if it has one then the command is executed, else it'll print ![image](https://github.com/Sectonidse/SCL/assets/94748461/91981c3d-2db8-4c57-b027-b3b42f3f3479)
 
-After the command is done, it'll execute the aftermath() def if it's not in the script mode (if SCLipt was drag-n-dropped into SCL).
-To stop the loop and quit the SCL, simply type "stop".
+After the command is done, it'll execute the `aftermath()` def if it's not in the script mode (if SCLipt was drag-n-dropped into SCL).
+To stop the loop and quit the SCL, simply type `stop`.
 
 # And then there's aftermath().
-aftermath() is a def that processes the input and calls the commander() to execute some commands. It modifies receiver and noCmdReceiver variables.
+`aftermath()` is a def that processes the input and calls the `commander()` to execute some commands. It modifies `receiver` and `noCmdReceiver` variables.
+
+***
+
+First thing that it does is that it asks the user for the input, saved to `receiver`
 
 # Startup
 At first, SCL loads libraries for the code and executes aftermath.

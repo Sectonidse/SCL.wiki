@@ -27,10 +27,10 @@ To stop the loop and quit the SCL, simply type `stop`.
 
 ***
 
-First thing that it does is that it asks the user for the input, saved to `receiver`
+First thing that it does is that it asks the user for the input, saved to `receiver`, which is then would have each word splited into the list.
 
 # Startup
-At first, SCL loads libraries for the code and executes aftermath.
+At first, SCL loads libraries for the code and executes `aftermath()`.
 
 ***
 More detailed page soon.

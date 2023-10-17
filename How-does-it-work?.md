@@ -27,3 +27,6 @@ aftermath() is a def that processes the input and calls the commander() to execu
 
 # Startup
 At first, SCL loads libraries for the code and executes aftermath.
+
+***
+More detailed page soon.

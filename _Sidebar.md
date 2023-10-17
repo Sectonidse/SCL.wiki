@@ -1,1 +1,1 @@
-To understand the code behind SCL, please read "How it works".
+To understand the code behind SCL, please read "How does it work".

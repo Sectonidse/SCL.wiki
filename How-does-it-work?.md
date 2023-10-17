@@ -20,6 +20,10 @@ Yes, i know that i could have used match case, but it was too late for me to lea
 Commander checks if receiver[0] for the actual commands, if it has one then the command is executed, else it'll print "This command does not exist."
 
 After the command is done, it'll execute the aftermath() def if it's not in the script mode (if SCLipt was drag-n-dropped into SCL).
+To stop the loop and quit the SCL, simply type "stop".
 
-# And then the aftermath().
-aftermath() is a def that
+# And then there's aftermath().
+aftermath() is a def that processes the input and calls the commander() to execute some commands. It modifies receiver and noCmdReceiver variables.
+
+# Startup
+At first, SCL loads libraries for the code and executes aftermath.
